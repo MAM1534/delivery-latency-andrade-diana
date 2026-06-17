@@ -1,0 +1,22 @@
+{
+  "name": "delivery-latency",
+  "version": "1.0.0",
+  "description": "Medicion y comparacion de latencia en MongoDB - Modelo A (referenciado) vs Modelo B (optimizado) - Caso: Delivery de Comida",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node src/app.js",
+    "seed:1000": "node seeds/seed.js 1000",
+    "seed:10000": "node seeds/seed.js 10000",
+    "seed:100000": "node seeds/seed.js 100000",
+    "experiment": "node measurement/run_experiment.js",
+    "stats": "node measurement/calcular_estadisticos.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0",
+    "dotenv": "^16.4.5",
+    "axios": "^1.7.2",
+    "@faker-js/faker": "^8.4.1"
+  }
+}
